@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f2945">
+  <meta name="description" content="A little birthday surprise made with love.">
+  <title>Happy Birthday, My Love ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+  <header class="topbar">
+    <span class="brand">A little surprise <span>♥</span></span>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">♫ <span>Music: off</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">For my favourite person</p>
+        <h1>Happy Birthday,<br><em>My Beautiful Wife</em></h1>
+        <p class="intro">Today is all about you — your smile, your kindness, and all the little things that make my world brighter.</p>
+        <button class="surprise-button" id="surpriseButton" type="button">Open your surprise <span>♥</span></button>
+        <p class="hint">Made with all my love, just for you.</p>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-frame">
+          <img src="assets/couple-1.jpg" alt="A favourite photo of us together" onerror="this.style.display='none';this.parentElement.classList.add('photo-fallback')">
+          <div class="photo-fallback-text">Our favourite memories<br>start with us ♥</div>
+        </div>
+        <span class="floating-heart heart-one">♥</span>
+        <span class="floating-heart heart-two">♡</span>
+      </div>
+    </section>
+
+    <section class="message-section" id="message">
+      <div class="section-heading">
+        <p class="eyebrow">A note from my heart</p>
+        <h2>To my forever love</h2>
+      </div>
+      <div class="letter">
+        <p>My love,</p>
+        <p>Thank you for filling ordinary days with happiness and making life feel special just by being in it. I am grateful for every laugh, every little adventure, and every memory we are creating together.</p>
+        <p>I hope this year brings you everything your heart wishes for. May you always feel loved, celebrated, and cherished — today and every day.</p>
+        <p class="signature">Forever yours, <span>♥</span></p>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-heading">
+        <p class="eyebrow">Little moments, big love</p>
+        <h2>Our memory lane</h2>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure><img src="assets/couple-1.jpg" alt="Memory together one"><figcaption>My favourite place is beside you.</figcaption></figure>
+        <figure><img src="assets/couple-2.jpg" alt="Memory together two"><figcaption>Every adventure is better together.</figcaption></figure>
+        <figure><img src="assets/couple-3.jpg" alt="Memory together three"><figcaption>More memories, more laughter.</figcaption></figure>
+        <figure><img src="assets/couple-4.jpg" alt="Memory together four"><figcaption>Us, today and always.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="cake" aria-hidden="true"><span class="flame"></span><span class="candle"></span><span class="cake-top"></span><span class="cake-base"></span></div>
+      <p class="eyebrow">Make a wish</p>
+      <h2>Here’s to another year of <em>us</em>.</h2>
+      <p class="closing-line">I choose you — today, tomorrow, and always.</p>
+      <button class="wish-button" id="wishButton" type="button">Send you a thousand kisses 💋</button>
+      <p class="wish-response" id="wishResponse" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>Created with love <span>♥</span> · Happy Birthday</footer>
+  <div class="modal" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Close">×</button>
+      <div class="modal-heart">♥</div>
+      <p class="eyebrow">One thing I’ll always promise</p>
+      <h2 id="modalTitle">You are loved beyond words.</h2>
+      <p>Thank you for being my happiness, my strength, and my favourite person. Happy Birthday, sweetheart. ❤️</p>
+      <button class="surprise-button" id="modalDone" type="button">A big hug for you</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
